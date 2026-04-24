@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* This second line makes sure our custom Dark Mode toggle button still works! */
+@custom-variant dark (&:is(.dark *));
